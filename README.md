@@ -6,3 +6,7 @@ This repository is used to practice Git and GitHub.
 - Kubuntu Linux
 - Git
 - GitHub CLI
+
+## Branching Practice
+
+This change was made on practice-branch.
